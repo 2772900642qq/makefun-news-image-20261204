@@ -1,5 +1,9 @@
 # Sum up 4 December's world news in one image
 
+[![make.fun](https://make.fun/badge/news-image-20261204.svg)](https://make.fun/bounty/news-image-20261204)
+[![rank](https://make.fun/badge/news-image-20261204/2772900642qq/makefun-news-image-20261204/rank.svg)](https://make.fun/bounty/news-image-20261204)
+[![reward](https://make.fun/badge/news-image-20261204/2772900642qq/makefun-news-image-20261204/reward.svg)](https://make.fun/bounty/news-image-20261204)
+
 Entry for the [make.fun](https://make.fun/bounty/news-image-20261204) bounty
 **"Sum up 4 December's world news in one image"** ($100, 50 places paid).
 
